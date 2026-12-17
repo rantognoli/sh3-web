@@ -26,12 +26,75 @@
     });
   }
 
-  // 2. Interactive Demo Player (Guided Tour)
+  // 2. Interactive Demo Video Player (Chapters + Progress) with Slide fallback
   document.querySelectorAll('.demo-player').forEach(function (player) {
-    const slides = Array.from(player.querySelectorAll('.demo-slide'));
+    const video = player.querySelector('.demo-video');
     const tabs = Array.from(player.querySelectorAll('.demo-tab'));
     const playBtn = player.querySelector('.demo-play-btn');
     const progressFill = player.querySelector('.demo-progress-fill');
+
+    if (video && tabs.length > 0) {
+      const seekPoints = tabs.map(function (t) {
+        return Number(t.getAttribute('data-seek') || '0');
+      });
+
+      function setActiveTab(idx) {
+        tabs.forEach(function (tab, i) {
+          const active = i === idx;
+          tab.classList.toggle('is-active', active);
+          tab.setAttribute('aria-selected', String(active));
+        });
+      }
+
+      function syncPlayBtn() {
+        if (!playBtn) return;
+        const paused = video.paused;
+        playBtn.textContent = paused ? '▶ Reproducir demo' : '⏸ Pausar';
+        playBtn.setAttribute('aria-pressed', String(!paused));
+      }
+
+      tabs.forEach(function (tab, idx) {
+        tab.addEventListener('click', function () {
+          video.currentTime = seekPoints[idx];
+          setActiveTab(idx);
+          const p = video.play();
+          if (p && typeof p.catch === 'function') p.catch(function () {});
+        });
+      });
+
+      if (playBtn) {
+        playBtn.addEventListener('click', function () {
+          if (video.paused) {
+            const p = video.play();
+            if (p && typeof p.catch === 'function') p.catch(function () {});
+          } else {
+            video.pause();
+          }
+        });
+      }
+
+      video.addEventListener('play', syncPlayBtn);
+      video.addEventListener('pause', syncPlayBtn);
+      video.addEventListener('ended', syncPlayBtn);
+
+      video.addEventListener('timeupdate', function () {
+        const cur = video.currentTime || 0;
+        const dur = video.duration || 36.5;
+        if (progressFill && dur > 0) {
+          progressFill.style.width = Math.min(100, (cur / dur) * 100) + '%';
+        }
+        let activeIdx = 0;
+        for (let i = 0; i < seekPoints.length; i += 1) {
+          if (cur + 0.2 >= seekPoints[i]) activeIdx = i;
+        }
+        setActiveTab(activeIdx);
+      });
+
+      syncPlayBtn();
+      return;
+    }
+
+    const slides = Array.from(player.querySelectorAll('.demo-slide'));
     if (slides.length === 0 || tabs.length === 0) return;
 
     let current = 0;
@@ -96,7 +159,48 @@
     startAuto();
   });
 
-  // 3. Normative Quick Hub Tabs (Home)
+  // 3. Lightbox zoom for .module-shot screenshots
+  const shots = Array.from(document.querySelectorAll('.module-shot img'));
+  if (shots.length > 0) {
+    const lightbox = document.createElement('div');
+    lightbox.className = 'sh3-lightbox';
+    lightbox.setAttribute('role', 'dialog');
+    lightbox.setAttribute('aria-modal', 'true');
+    lightbox.innerHTML =
+      '<div class="sh3-lightbox-inner">' +
+      '<button type="button" class="sh3-lightbox-close" aria-label="Cerrar imagen">&times;</button>' +
+      '<img src="" alt="" />' +
+      '<div class="sh3-lightbox-caption"></div>' +
+      '</div>';
+    document.body.appendChild(lightbox);
+
+    const lbImg = lightbox.querySelector('img');
+    const lbCap = lightbox.querySelector('.sh3-lightbox-caption');
+    const lbClose = lightbox.querySelector('.sh3-lightbox-close');
+
+    const closeLb = function () {
+      lightbox.classList.remove('is-open');
+    };
+
+    shots.forEach(function (img) {
+      img.addEventListener('click', function () {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt || '';
+        lbCap.textContent = img.alt || '';
+        lightbox.classList.add('is-open');
+      });
+    });
+
+    lbClose.addEventListener('click', closeLb);
+    lightbox.addEventListener('click', function (ev) {
+      if (ev.target === lightbox) closeLb();
+    });
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape') closeLb();
+    });
+  }
+
+  // 4. Normative Quick Hub Tabs (Home)
   document.querySelectorAll('.norm-hub').forEach(function (hub) {
     const buttons = Array.from(hub.querySelectorAll('.norm-tab-btn'));
     const panels = Array.from(hub.querySelectorAll('.norm-panel'));
@@ -115,7 +219,7 @@
     });
   });
 
-  // 4. Real-Time Search Filter on Consulting Detail Pages
+  // 5. Real-Time Search Filter on Consulting Detail Pages
   const searchInput = document.querySelector('.detail-search-input');
   const cards = Array.from(document.querySelectorAll('.details-stack .detail-card'));
   if (searchInput && cards.length > 0) {
@@ -151,7 +255,7 @@
     applyFilter();
   }
 
-  // 5. Pricing Billing Toggle (Monthly vs Annual) on /plataforma/
+  // 6. Pricing Billing Toggle (Monthly vs Annual) on /plataforma/
   const billingButtons = Array.from(document.querySelectorAll('.billing-btn'));
   if (billingButtons.length > 0) {
     const priceEls = Array.from(document.querySelectorAll('.price-amount[data-monthly]'));
@@ -176,7 +280,7 @@
     });
   }
 
-  // 6. Smart Contact Form (WhatsApp + Email)
+  // 7. Smart Contact Form (WhatsApp + Email)
   const form = document.querySelector('.contact-form');
   if (form) {
     const status = form.querySelector('.form-status');

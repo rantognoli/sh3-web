@@ -16,15 +16,15 @@
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="es_AR" />
     <meta property="og:image" content="../assets/img/plataforma-hero-visual.jpg" />
-    <link rel="icon" type="image/svg+xml" href="../assets/img/isotipo-sh3.svg" />
-    <link rel="alternate icon" href="../assets/img/isotipo-sh3.png" />
+    <link rel="icon" type="image/svg+xml" href="../assets/img/isotipo-sh3.svg?v=20261217b" />
+    <link rel="alternate icon" href="../assets/img/isotipo-sh3.png?v=20261217b" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="../assets/site.css" />
+    <link rel="stylesheet" href="../assets/site.css?v=20261217b" />
   </head>
   <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -44,7 +44,7 @@
     <header class="site-header">
       <div class="container nav-wrap">
         <a href="../" class="logo-link" aria-label="SH3 Consultores - Inicio">
-          <img src="../assets/img/logo-sh3.svg" alt="SH3 Consultores" />
+          <img src="../assets/img/logo-sh3.svg?v=20261217b" alt="SH3 Consultores" width="168" height="55" />
         </a>
 
         <button
@@ -132,101 +132,59 @@
             </p>
           </div>
 
-          <div class="demo-player" aria-label="Tour interactivo por módulos de SH3 Suite">
+          <div class="demo-player" aria-label="Video demo interactivo por módulos de SH3 Suite">
             <div class="demo-player-bar">
               <div class="browser-dots" aria-hidden="true">
                 <span></span><span></span><span></span>
               </div>
               <div class="browser-url">https://sh3-demo-production.up.railway.app</div>
               <div class="demo-controls">
-                <button type="button" class="demo-play-btn" aria-pressed="false">⏸ Pausar tour</button>
+                <button type="button" class="demo-play-btn" aria-pressed="false">▶ Reproducir demo</button>
+                <a
+                  href="../assets/video/sh3-suite-demo.mp4?v=20261217b"
+                  download="SH3-Suite-Digital-Demo.mp4"
+                  class="demo-download-link"
+                >
+                  ⬇ Descargar MP4
+                </a>
               </div>
             </div>
 
             <div class="demo-viewport">
-              <div class="demo-slide is-active">
-                <img src="../assets/img/app/app-dashboard.png" alt="Tablero gerencial interactivo SH3" />
-                <div class="demo-caption">
-                  <div>
-                    <span class="demo-caption-tag">1 · Tablero Ejecutivo</span>
-                    <h3>Qué atender hoy + gráficos que filtran al instante</h3>
-                    <p>Clic en cualquier barra o segmento de estado para abrir exactamente los hallazgos o requisitos vencidos.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="demo-slide">
-                <img src="../assets/img/app/app-hallazgos.png" alt="Detalle y gobernanza de hallazgos CAPA" />
-                <div class="demo-caption">
-                  <div>
-                    <span class="demo-caption-tag">2 · Hallazgos y Gobernanza</span>
-                    <h3>Origen protegido por rol + flujo completo hasta cierre</h3>
-                    <p>El autor protege la detección, el responsable carga contención/acciones y Auditoría verifica eficacia con evidencia.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="demo-slide">
-                <img src="../assets/img/app/app-requisitos.png" alt="Matriz Legal y Radar BORA" />
-                <div class="demo-caption">
-                  <div>
-                    <span class="demo-caption-tag">3 · Matriz Legal Argentina</span>
-                    <h3>Kit de 30 normas base + enlaces InfoLEG + Radar BORA</h3>
-                    <p>Filtros por jurisdicción, criticidad y estado de cumplimiento con importador Excel/CSV y alertas diarias del Boletín Oficial.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="demo-slide">
-                <img src="../assets/img/app/app-procesos.png" alt="Editor de Mapa de Procesos" />
-                <div class="demo-caption">
-                  <div>
-                    <span class="demo-caption-tag">4 · Procesos y RACI</span>
-                    <h3>Flujograma por carriles, matriz RACI y PDF controlado</h3>
-                    <p>Vinculá riesgos, controles, sistemas y videos instructivos por actividad, ocultando borradores para usuarios Lectores.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="demo-slide">
-                <img src="../assets/img/app/app-iper.png" alt="Matriz IPER 5x5 interactiva" />
-                <div class="demo-caption">
-                  <div>
-                    <span class="demo-caption-tag">5 · Matriz IPER 5×5</span>
-                    <h3>Mapa de calor interactivo y reducción porcentual de riesgo</h3>
-                    <p>Reglas de integridad que impiden bajar el nivel de riesgo residual si no hay controles documentados en la jerarquía.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="demo-slide">
-                <img src="../assets/img/pack-pro-ia-visual.jpg" alt="Inspector visual IA Pack Pro" />
-                <div class="demo-caption">
-                  <div>
-                    <span class="demo-caption-tag">6 · Pack Pro con IA</span>
-                    <h3>Asistencia real sin reemplazar el criterio técnico</h3>
-                    <p>Inspector de fotos en campo, generador de planillas desde requisitos legales y entrevistador de procesos por chat/voz.</p>
-                  </div>
-                </div>
-              </div>
+              <video
+                class="demo-video"
+                controls
+                playsinline
+                preload="metadata"
+                poster="../assets/img/app/app-dashboard.png?v=20261217b"
+              >
+                <source src="../assets/video/sh3-suite-demo.mp4?v=20261217b" type="video/mp4" />
+                Tu navegador no soporta video HTML5. Podés
+                <a href="../assets/video/sh3-suite-demo.mp4?v=20261217b">descargar el video demo aquí</a>.
+              </video>
             </div>
 
             <div class="demo-progress-track">
-              <div class="demo-progress-fill" style="width: 16.6%;"></div>
+              <div class="demo-progress-fill" style="width: 0%;"></div>
             </div>
 
-            <div class="demo-chapters" role="tablist" aria-label="Capítulos del tour">
-              <button type="button" class="demo-tab is-active" role="tab" aria-selected="true">
+            <div class="demo-chapters" role="tablist" aria-label="Capítulos del video demo">
+              <button type="button" class="demo-tab is-active" data-seek="3.5" role="tab" aria-selected="true">
                 <span>01</span><strong>Tablero</strong>
               </button>
-              <button type="button" class="demo-tab" role="tab" aria-selected="false">
+              <button type="button" class="demo-tab" data-seek="9.5" role="tab" aria-selected="false">
                 <span>02</span><strong>Hallazgos</strong>
               </button>
-              <button type="button" class="demo-tab" role="tab" aria-selected="false">
+              <button type="button" class="demo-tab" data-seek="15.5" role="tab" aria-selected="false">
                 <span>03</span><strong>Requisitos</strong>
               </button>
-              <button type="button" class="demo-tab" role="tab" aria-selected="false">
+              <button type="button" class="demo-tab" data-seek="21.5" role="tab" aria-selected="false">
                 <span>04</span><strong>Procesos</strong>
               </button>
-              <button type="button" class="demo-tab" role="tab" aria-selected="false">
-                <span>05</span><strong>IPER 5×5</strong>
+              <button type="button" class="demo-tab" data-seek="27.5" role="tab" aria-selected="false">
+                <span>05</span><strong>IPER y Amb.</strong>
               </button>
-              <button type="button" class="demo-tab" role="tab" aria-selected="false">
+              <button type="button" class="demo-tab" data-seek="33.5" role="tab" aria-selected="false">
                 <span>06</span><strong>Pack Pro IA</strong>
               </button>
             </div>
@@ -254,11 +212,12 @@
                   <li>Importador de checklists desde Excel/CSV y editor visual con puntaje ponderado y vencimientos programados.</li>
                   <li>Ejecución en planta desde celular o tablet con fotos por ítem, firma en pantalla y desvío automático a Hallazgo.</li>
                   <li><strong>Gobernanza estricta en 3 niveles:</strong> origen protegido para el autor/Admin, reclasificación por Auditoría y cierre formal con verificación de eficacia.</li>
-                  <li>Exportación a Excel y legajo ZIP completo con evidencias adjuntas.</li>
+                  <li>Adjuntos multimedia con <strong>arrastrar y soltar o Ctrl+V</strong> desde la creación, más exportación a Excel y legajo ZIP completo.</li>
+                  <li><strong>Matrices vivas:</strong> vinculá desvíos e incidentes directo al proceso o revalorizá riesgos IPER y Ambientales con un clic.</li>
                 </ul>
               </div>
               <div class="module-shot">
-                <img src="../assets/img/app/app-hallazgos.png" alt="Pantalla de Hallazgo y flujo CAPA" />
+                <img src="../assets/img/app/app-hallazgos.png?v=20261217b" alt="Pantalla de Hallazgo, evidencias y flujo CAPA" />
               </div>
             </article>
 
@@ -274,7 +233,7 @@
                 </ul>
               </div>
               <div class="module-shot">
-                <img src="../assets/img/app/app-requisitos.png" alt="Matriz de Requisitos Aplicables" />
+                <img src="../assets/img/app/app-requisitos.png?v=20261217b" alt="Matriz de Requisitos Aplicables" />
               </div>
             </article>
 
@@ -283,14 +242,14 @@
                 <span class="norm-pill">Módulo 03 · ISO 9001 / BPM</span>
                 <h3>Mapa de Procesos Operativos, RACI y Procedimiento PDF</h3>
                 <ul>
-                  <li>Editor visual por carriles (swimlanes) con nodos de inicio, actividad, inspección, decisión, paralelo y salida/registro.</li>
+                  <li>Editor visual por carriles (swimlanes) con <strong>Auto-ordenar inteligente</strong>, vista en <strong>Pantalla completa</strong> y ficha operativa por paso.</li>
                   <li>Tabla <strong>Pasos y RACI automática</strong> con soporte de sistema/app utilizada, rol Informado (I) y enlace a video instructivo operativo.</li>
-                  <li><strong>Vista Procedimiento (PDF)</strong> con ficha SIPOC, código controlado y exportación a Excel y SVG.</li>
+                  <li><strong>Vista Procedimiento (PDF)</strong> con ficha SIPOC, código controlado, hallazgos abiertos por paso y exportación a Excel y SVG.</li>
                   <li>Versionado formal (<em>Borrador / Vigente / Archivado</em>) con privacidad total: los Lectores solo ven procesos vigentes.</li>
                 </ul>
               </div>
               <div class="module-shot">
-                <img src="../assets/img/app/app-procesos.png" alt="Editor visual de procesos con carriles" />
+                <img src="../assets/img/app/app-procesos.png?v=20261217b" alt="Editor visual de procesos con carriles y pantalla completa" />
               </div>
             </article>
 
@@ -299,14 +258,14 @@
                 <span class="norm-pill">Módulo 04 · ISO 45001 / Ley 19.587</span>
                 <h3>Matriz IPER (Peligros y Evaluación de Riesgos) 5×5</h3>
                 <ul>
-                  <li>Cálculo automático de riesgo Inicial vs. Residual (Probabilidad × Severidad 5×5) y reducción porcentual lograda.</li>
-                  <li><strong>Mapa de calor 5×5 clicable</strong> para filtrar en un toque los puestos y tareas críticas.</li>
-                  <li>Jerarquía obligatoria de 5 controles (Eliminación, Sustitución, Ingeniería, Administrativos, EPP) con validación que impide bajar el riesgo sin medidas cargadas.</li>
-                  <li>Generación directa de hallazgos CAPA desde riesgos críticos y vinculación con procesos y requisitos.</li>
+                  <li><strong>Criterios objetivos 1–5 editables</strong> basados en ISO 45001 / IRAM 3800 para definir Probabilidad y Severidad sin subjetividades.</li>
+                  <li><strong>Mapa de calor 5×5 clicable</strong> para filtrar en un toque los puestos y tareas críticas, más cálculo de reducción porcentual.</li>
+                  <li>Jerarquía obligatoria de 5 controles con validación que impide bajar el riesgo sin medidas cargadas y reglas de SLA automático en incidentes.</li>
+                  <li>Generación directa de hallazgos CAPA desde riesgos críticos y revalorización en vivo desde Hallazgos.</li>
                 </ul>
               </div>
               <div class="module-shot">
-                <img src="../assets/img/app/app-iper.png" alt="Matriz IPER 5x5 interactiva" />
+                <img src="../assets/img/app/app-iper.png?v=20261217b" alt="Matriz IPER 5x5 interactiva" />
               </div>
             </article>
 
@@ -315,14 +274,14 @@
                 <span class="norm-pill">Módulo 05 · ISO 14001 / F+M+A+R</span>
                 <h3>Matriz de Aspectos e Impactos Ambientales</h3>
                 <ul>
-                  <li>Valoración multicriterio por Frecuencia, Magnitud, Alcance y Recuperabilidad (F+M+A+R) en condición normal, anormal y emergencia.</li>
-                  <li>Cálculo automático de significancia con <em>override</em> obligatorio cuando existe un requisito legal aplicable.</li>
-                  <li>Vinculación directa con controles operacionales, planes de contingencia y exportación lista para auditoría.</li>
-                  <li>Organigrama institucional con <strong>Direcciones y Áreas</strong> unificado para toda la suite.</li>
+                  <li>Valoración multicriterio por Frecuencia, Magnitud, Alcance y Recuperabilidad (F+M+A+R) con <strong>criterios 1–5 editables por empresa</strong>.</li>
+                  <li>Cálculo automático de significancia con <em>override</em> obligatorio cuando existe un requisito legal aplicable y planes de emergencia.</li>
+                  <li>Vinculación directa con hallazgos, controles operacionales, procesos y exportación lista para auditoría.</li>
+                  <li>Organigrama institucional con <strong>Direcciones y Áreas</strong> unificado y filtros de privacidad por rol.</li>
                 </ul>
               </div>
               <div class="module-shot">
-                <img src="../assets/img/app/app-dashboard.png" alt="Tablero consolidado de cumplimiento SGI" />
+                <img src="../assets/img/app/app-ambiental.png?v=20261217b" alt="Matriz de Aspectos e Impactos Ambientales F+M+A+R" />
               </div>
             </article>
           </div>
@@ -350,7 +309,7 @@
                 </div>
                 <div class="pro-mini">
                   <h4>Entrevistador Procesos</h4>
-                  <p>Chat o dictado guiado con el referente del área para armar un flujograma + SIPOC en borrador.</p>
+                  <p>Chat, dictado por voz o carga de procedimientos Word/PDF para generar el flujograma + SIPOC en borrador.</p>
                 </div>
               </div>
             </div>
@@ -634,7 +593,7 @@
       <div class="container footer-grid">
         <div>
           <a href="../" class="footer-logo" aria-label="SH3 Consultores - Inicio">
-            <img src="../assets/img/logo-sh3-dark.svg" alt="SH3 Consultores" />
+            <img src="../assets/img/logo-sh3-dark.svg?v=20261217b" alt="SH3 Consultores" width="196" height="65" />
           </a>
           <p>Soluciones prácticas en campo y tecnología propia para gestionar cumplimiento legal, riesgos y mejora continua.</p>
         </div>
@@ -680,6 +639,6 @@
       <img src="../assets/img/whatsapp.svg" alt="" aria-hidden="true" width="26" height="26" />
     </a>
 
-    <script src="../assets/site.js"></script>
+    <script src="../assets/site.js?v=20261217b"></script>
   </body>
 </html>

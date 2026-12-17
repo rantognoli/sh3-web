@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --carbon: #3c3c3b;
   --carbon-deep: #242524;
   --carbon-ink: #161817;
@@ -23,8 +23,8 @@
   --radius-sm: 14px;
   --shadow: 0 20px 50px rgba(24, 26, 25, 0.11);
   --shadow-sm: 0 8px 24px rgba(24, 26, 25, 0.06);
-  --font-display: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
-  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Manrope', 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
 }
 
 *,
@@ -89,7 +89,7 @@ h2 {
 
 h3 {
   font-size: clamp(1.1rem, 1.7vw, 1.38rem);
-  font-weight: 750;
+  font-weight: 700;
 }
 
 p {
@@ -340,8 +340,9 @@ textarea:focus-visible {
 }
 
 .logo-link img {
-  width: 158px;
-  height: 52px;
+  width: 168px;
+  height: auto;
+  display: block;
   object-fit: contain;
   transition: transform 0.22s ease;
 }
@@ -380,7 +381,7 @@ textarea:focus-visible {
   background: var(--blue-soft);
   color: var(--blue-dark);
   border: 1px solid rgba(24, 141, 155, 0.25);
-  font-weight: 750;
+  font-weight: 700;
   transition: background 0.15s ease, color 0.15s ease;
 }
 
@@ -457,7 +458,7 @@ textarea:focus-visible {
   border-radius: 10px;
   padding: 7px 12px;
   color: var(--carbon-ink);
-  font-weight: 750;
+  font-weight: 700;
   cursor: pointer;
 }
 
@@ -579,15 +580,15 @@ textarea:focus-visible {
   border-radius: 12px;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.14);
-  background: #0f1419;
+  background: #f4f5f2;
   aspect-ratio: 16 / 10;
 }
 
 .hero-preview-shot img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
+  object-position: center;
 }
 
 .hero-preview-metrics {
@@ -790,9 +791,34 @@ textarea:focus-visible {
 
 .demo-viewport {
   position: relative;
-  aspect-ratio: 16 / 9.2;
-  background: #0d1217;
+  aspect-ratio: 16 / 9;
+  background: #111315;
   overflow: hidden;
+}
+
+.demo-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  background: #111315;
+}
+
+.demo-download-link {
+  background: rgba(24, 141, 155, 0.22);
+  color: #9eeaf2;
+  border: 1px solid rgba(24, 141, 155, 0.55);
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.demo-download-link:hover {
+  background: var(--blue);
+  color: #ffffff;
 }
 
 .demo-slide {
@@ -1132,7 +1158,7 @@ textarea:focus-visible {
   padding-top: 10px;
   border-top: 1px solid var(--line);
   font-size: 0.8rem;
-  font-weight: 750;
+  font-weight: 700;
 }
 
 .norm-item-links a:first-child {
@@ -1879,12 +1905,78 @@ textarea:focus-visible {
   overflow: hidden;
   border: 1px solid var(--line);
   box-shadow: var(--shadow-sm);
-  background: #0f1419;
+  background: #f4f5f2;
+  cursor: zoom-in;
+  position: relative;
 }
 
 .module-shot img {
   width: 100%;
   height: auto;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.module-shot:hover img {
+  transform: scale(1.015);
+}
+
+.sh3-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: rgba(15, 18, 20, 0.88);
+  backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.sh3-lightbox.is-open {
+  display: flex;
+}
+
+.sh3-lightbox-inner {
+  position: relative;
+  max-width: min(1240px, 95vw);
+  max-height: 92vh;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
+
+.sh3-lightbox-inner img {
+  display: block;
+  max-width: 100%;
+  max-height: 85vh;
+  width: auto;
+  height: auto;
+}
+
+.sh3-lightbox-caption {
+  padding: 10px 18px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--carbon-ink);
+  background: #ffffff;
+  border-top: 1px solid var(--line);
+}
+
+.sh3-lightbox-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(22, 24, 23, 0.82);
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
 }
 
 .pro-showcase {
@@ -2126,7 +2218,7 @@ textarea:focus-visible {
 
 .faq-item summary {
   cursor: pointer;
-  font-weight: 750;
+  font-weight: 700;
   font-family: var(--font-display);
   color: var(--carbon-ink);
   list-style: none;
@@ -2166,15 +2258,18 @@ textarea:focus-visible {
 }
 
 .footer-logo {
-  display: inline-flex;
-  align-items: center;
-  width: 176px;
+  display: block;
+  width: 196px;
+  background: transparent !important;
+  padding: 0;
+  border-radius: 0;
   margin-bottom: 14px;
 }
 
 .footer-logo img {
-  width: 100%;
-  height: 56px;
+  display: block;
+  width: 196px;
+  height: auto;
   object-fit: contain;
 }
 
