@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 112" fill="none">
+  <path d="M 56.00 9.22 L 94.11 31.22 L 83.44 37.38 L 69.72 29.46 L 52.95 39.14 L 66.67 47.06 L 56.00 53.22 L 17.89 31.22 L 28.56 25.06 L 42.28 32.98 L 59.05 23.30 L 45.33 15.38 Z" fill="#188d9b" />
+  <path d="M 15.80 35.21 L 53.90 57.21 L 53.90 66.45 L 26.47 50.61 L 26.47 58.75 L 53.90 74.59 L 53.90 101.21 L 15.80 79.21 L 15.80 69.97 L 43.23 85.81 L 43.23 77.67 L 15.80 61.83 Z" fill="#f39200" />
+  <path d="M 58.10 57.21 L 96.20 35.21 L 96.20 54.13 L 90.87 60.29 L 96.20 60.29 L 96.20 79.21 L 58.10 101.21 L 58.10 91.97 L 85.53 76.13 L 85.53 67.99 L 67.24 78.55 L 67.24 69.31 L 85.53 58.75 L 85.53 50.61 L 58.10 66.45 Z" fill="#69b42e" />
+  <text x="116" y="61" fill="#ffffff" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="58" font-weight="800" letter-spacing="1">SH3</text>
+  <text x="120" y="84" fill="#f4f5f2" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-size="17.5" font-weight="700" letter-spacing="2.4">CONSULTORES</text>
+  <rect x="120" y="95" width="64" height="3.5" rx="1.5" fill="#f39200" />
+  <rect x="184" y="95" width="64" height="3.5" rx="1.5" fill="#69b42e" />
+  <rect x="248" y="95" width="64" height="3.5" rx="1.5" fill="#188d9b" />
+</svg>

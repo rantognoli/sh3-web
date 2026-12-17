@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <style>
+    .sh3-face-s { animation: sh3PulseS 5.6s ease-in-out infinite; transform-origin: center; }
+    .sh3-face-h { animation: sh3PulseH 5.6s ease-in-out infinite; transform-origin: center; }
+    .sh3-face-3 { animation: sh3Pulse3 5.6s ease-in-out infinite; transform-origin: center; }
+    @keyframes sh3PulseS {
+      0%, 8%, 36%, 100% { transform: translate(0px, 0px); opacity: 1; }
+      18% { transform: translate(-3.2px, 1.8px); opacity: 0.94; }
+    }
+    @keyframes sh3PulseH {
+      0%, 16%, 44%, 100% { transform: translate(0px, 0px); opacity: 1; }
+      26% { transform: translate(0px, -3.6px); opacity: 0.94; }
+    }
+    @keyframes sh3Pulse3 {
+      0%, 24%, 52%, 100% { transform: translate(0px, 0px); opacity: 1; }
+      34% { transform: translate(3.2px, 1.8px); opacity: 0.94; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sh3-face-s, .sh3-face-h, .sh3-face-3 { animation: none; }
+    }
+  </style>
+  <path class="sh3-face-h" d="M 60.00 8.96 L 101.57 32.96 L 89.93 39.68 L 74.96 31.04 L 56.67 41.60 L 71.64 50.24 L 60.00 56.96 L 18.43 32.96 L 30.07 26.24 L 45.04 34.88 L 63.33 24.32 L 48.36 15.68 Z" fill="#188d9b" />
+  <path class="sh3-face-s" d="M 16.14 37.32 L 57.71 61.32 L 57.71 71.40 L 27.78 54.12 L 27.78 63.00 L 57.71 80.28 L 57.71 109.32 L 16.14 85.32 L 16.14 75.24 L 46.07 92.52 L 46.07 83.64 L 16.14 66.36 Z" fill="#f39200" />
+  <path class="sh3-face-3" d="M 62.29 61.32 L 103.86 37.32 L 103.86 57.96 L 98.04 64.68 L 103.86 64.68 L 103.86 85.32 L 62.29 109.32 L 62.29 99.24 L 92.22 81.96 L 92.22 73.08 L 72.26 84.60 L 72.26 74.52 L 92.22 63.00 L 92.22 54.12 L 62.29 71.40 Z" fill="#69b42e" />
+</svg>
