@@ -1,4 +1,10 @@
 (function () {
+  function trackEvent(eventName, params) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', eventName, params || {});
+    }
+  }
+
   // 1. Mobile Navigation Menu
   const menuButton = document.querySelector('.menu-button');
   const navigation = document.querySelector('.main-nav');
@@ -73,7 +79,15 @@
         });
       }
 
-      video.addEventListener('play', syncPlayBtn);
+      let playTracked = false;
+
+      video.addEventListener('play', function () {
+        syncPlayBtn();
+        if (!playTracked) {
+          playTracked = true;
+          trackEvent('play_demo_video', { page_path: window.location.pathname });
+        }
+      });
       video.addEventListener('pause', syncPlayBtn);
       video.addEventListener('ended', syncPlayBtn);
 
@@ -311,6 +325,11 @@
       event.preventDefault();
       const data = collectFormData();
       if (!data) return;
+      trackEvent('submit_contact_form', {
+        method: 'whatsapp',
+        service: data.service || 'general',
+        page_path: window.location.pathname,
+      });
       if (status) status.textContent = 'Abriendo WhatsApp con tu consulta preparada…';
       window.open(
         'https://wa.me/5491163375750?text=' + encodeURIComponent(data.body),
@@ -323,6 +342,11 @@
       emailBtn.addEventListener('click', function () {
         const data = collectFormData();
         if (!data) return;
+        trackEvent('submit_contact_form', {
+          method: 'email',
+          service: data.service || 'general',
+          page_path: window.location.pathname,
+        });
         const subject =
           'Consulta SH3' +
           (data.service ? ' - ' + data.service : '') +
@@ -336,4 +360,39 @@
       });
     }
   }
+
+  // 8. GA4 Key Interaction Tracking
+  document.addEventListener('click', function (event) {
+    const link = event.target && event.target.closest ? event.target.closest('a') : null;
+    if (!link) return;
+    const href = String(link.getAttribute('href') || '').trim();
+    if (!href) return;
+    const text = String(link.textContent || link.getAttribute('aria-label') || '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 100);
+    const pagePath = window.location.pathname;
+
+    if (href.indexOf('wa.me/') !== -1) {
+      trackEvent('click_whatsapp', { link_text: text, page_path: pagePath });
+      return;
+    }
+    if (href.indexOf('mailto:') === 0) {
+      trackEvent('click_email', { link_text: text, page_path: pagePath });
+      return;
+    }
+    if (href.indexOf('sh3-demo-production.up.railway.app') !== -1) {
+      trackEvent('click_demo', { link_text: text, page_path: pagePath });
+      return;
+    }
+    const cleanHref = href.split('#')[0].split('?')[0];
+    if (/\.pdf$/i.test(cleanHref)) {
+      const fileName = cleanHref.split('/').pop() || cleanHref;
+      trackEvent('download_brochure', {
+        file_name: fileName,
+        link_text: text,
+        page_path: pagePath,
+      });
+    }
+  });
 })();
