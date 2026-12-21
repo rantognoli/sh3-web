@@ -173,6 +173,25 @@
     startAuto();
   });
 
+  // 2b. Interactive 5-Module Showcase Tabs (/plataforma/)
+  document.querySelectorAll('[data-module-tabs]').forEach(function (shell) {
+    const buttons = Array.from(shell.querySelectorAll('.mod-tab-btn'));
+    const panels = Array.from(shell.querySelectorAll('.mod-tab-panel'));
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const target = btn.getAttribute('data-mod-target');
+        buttons.forEach(function (b) {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+        panels.forEach(function (p) {
+          p.classList.toggle('is-active', p.id === target);
+        });
+      });
+    });
+  });
+
   // 3. Lightbox zoom for .module-shot screenshots
   const shots = Array.from(document.querySelectorAll('.module-shot img'));
   if (shots.length > 0) {
@@ -214,7 +233,7 @@
     });
   }
 
-  // 4. Normative Quick Hub Tabs (Home)
+  // 4. Normative Quick Hub Tabs (Backward compatible)
   document.querySelectorAll('.norm-hub').forEach(function (hub) {
     const buttons = Array.from(hub.querySelectorAll('.norm-tab-btn'));
     const panels = Array.from(hub.querySelectorAll('.norm-panel'));

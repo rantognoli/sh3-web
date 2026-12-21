@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none" role="img" aria-label="Esquema modular de SH3 Suite Digital: Núcleo SH3 conectado a 5 módulos SGI y Pack Pro IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14181A"/>
+      <stop offset="100%" stop-color="#1B262B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#188D9B" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#188D9B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coreGrad" x1="250" y1="158" x2="390" y2="262" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#188D9B"/>
+      <stop offset="100%" stop-color="#0E6F7D"/>
+    </linearGradient>
+    <linearGradient id="proGrad" x1="200" y1="346" x2="440" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D28D9" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#188D9B" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" rx="22" fill="url(#bg)"/>
+  <rect width="640" height="420" rx="22" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="638.5" height="418.5" rx="21.25" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+  <!-- Subtle architectural dot grid -->
+  <g fill="#FFFFFF" fill-opacity="0.08">
+    <circle cx="48" cy="48" r="1.5"/><circle cx="96" cy="48" r="1.5"/><circle cx="144" cy="48" r="1.5"/><circle cx="496" cy="48" r="1.5"/><circle cx="544" cy="48" r="1.5"/><circle cx="592" cy="48" r="1.5"/>
+    <circle cx="48" cy="372" r="1.5"/><circle cx="96" cy="372" r="1.5"/><circle cx="544" cy="372" r="1.5"/><circle cx="592" cy="372" r="1.5"/>
+  </g>
+
+  <!-- Connection lines from SH3 Core to 5 Modules -->
+  <g stroke-width="1.6" stroke-linecap="round">
+    <path d="M256 184 C205 150, 185 110, 152 94" stroke="#188D9B" stroke-opacity="0.75"/>
+    <path d="M384 184 C435 150, 455 110, 488 94" stroke="#188D9B" stroke-opacity="0.75"/>
+    <path d="M252 214 L182 214" stroke="#F39200" stroke-opacity="0.75"/>
+    <path d="M388 214 L458 214" stroke="#69B42E" stroke-opacity="0.75"/>
+    <path d="M320 156 L320 108" stroke="#188D9B" stroke-opacity="0.8"/>
+    <path d="M320 264 L320 338" stroke="#A78BFA" stroke-dasharray="4 4" stroke-opacity="0.75"/>
+  </g>
+
+  <!-- Pulse dots on connectors -->
+  <circle cx="205" cy="144" r="3.5" fill="#188D9B"/>
+  <circle cx="435" cy="144" r="3.5" fill="#188D9B"/>
+  <circle cx="218" cy="214" r="3.5" fill="#F39200"/>
+  <circle cx="422" cy="214" r="3.5" fill="#69B42E"/>
+  <circle cx="320" cy="132" r="3.5" fill="#67E8F9"/>
+
+  <!-- Module 1: Top Left - Hallazgos & Controles -->
+  <g transform="translate(26, 40)">
+    <rect width="176" height="74" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <circle cx="22" cy="24" r="5" fill="#F39200"/>
+    <text x="35" y="28" fill="#FFFFFF" font-family="Manrope, system-ui, sans-serif" font-size="12.5" font-weight="700">Hallazgos y Controles</text>
+    <text x="16" y="49" fill="rgba(255,255,255,0.68)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10.5">Planillas, CAPA y evidencias</text>
+    <text x="16" y="63" fill="#8CEEF7" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="9.5" font-weight="600">MÓDULO 01</text>
+  </g>
+
+  <!-- Module 2: Top Center - Procesos -->
+  <g transform="translate(232, 30)">
+    <rect width="176" height="74" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(24,141,155,0.45)"/>
+    <circle cx="22" cy="24" r="5" fill="#188D9B"/>
+    <text x="35" y="28" fill="#FFFFFF" font-family="Manrope, system-ui, sans-serif" font-size="12.5" font-weight="700">Mapa de Procesos</text>
+    <text x="16" y="49" fill="rgba(255,255,255,0.68)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10.5">Flujos, SIPOC, RACI y PDF</text>
+    <text x="16" y="63" fill="#8CEEF7" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="9.5" font-weight="600">MÓDULO 03</text>
+  </g>
+
+  <!-- Module 3: Top Right - Requisitos Legales -->
+  <g transform="translate(438, 40)">
+    <rect width="176" height="74" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)"/>
+    <circle cx="22" cy="24" r="5" fill="#188D9B"/>
+    <text x="35" y="28" fill="#FFFFFF" font-family="Manrope, system-ui, sans-serif" font-size="12.5" font-weight="700">Requisitos Legales</text>
+    <text x="16" y="49" fill="rgba(255,255,255,0.68)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10.5">14 Kits AR + Radar BORA</text>
+    <text x="16" y="63" fill="#8CEEF7" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="9.5" font-weight="600">MÓDULO 02</text>
+  </g>
+
+  <!-- Module 4: Mid Left - IPER 5x5 -->
+  <g transform="translate(26, 178)">
+    <rect width="156" height="74" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(243,146,0,0.4)"/>
+    <circle cx="22" cy="24" r="5" fill="#F39200"/>
+    <text x="35" y="28" fill="#FFFFFF" font-family="Manrope, system-ui, sans-serif" font-size="12.5" font-weight="700">Matriz IPER 5×5</text>
+    <text x="16" y="49" fill="rgba(255,255,255,0.68)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10.5">Riesgos SySO + Jerarquía</text>
+    <text x="16" y="63" fill="#FCD34D" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="9.5" font-weight="600">MÓDULO 04</text>
+  </g>
+
+  <!-- Module 5: Mid Right - Ambiental -->
+  <g transform="translate(458, 178)">
+    <rect width="156" height="74" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(105,180,46,0.42)"/>
+    <circle cx="22" cy="24" r="5" fill="#69B42E"/>
+    <text x="35" y="28" fill="#FFFFFF" font-family="Manrope, system-ui, sans-serif" font-size="12.5" font-weight="700">Matriz Ambiental</text>
+    <text x="16" y="49" fill="rgba(255,255,255,0.68)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10.5">Aspectos F+M+A+R ISO 14001</text>
+    <text x="16" y="63" fill="#A3E635" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="9.5" font-weight="600">MÓDULO 05</text>
+  </g>
+
+  <!-- Center Hub: SH3 CORE -->
+  <g transform="translate(244, 156)">
+    <rect width="152" height="108" rx="18" fill="url(#coreGrad)" stroke="#7CEBF5" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="76" y="34" text-anchor="middle" fill="#CFFAFE" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.4">NÚCLEO COMPARTIDO</text>
+    <text x="76" y="57" text-anchor="middle" fill="#FFFFFF" font-family="Manrope, system-ui, sans-serif" font-size="17" font-weight="800">SH3 Core</text>
+    <text x="76" y="77" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10.5">Áreas · Roles · Evidencias</text>
+    <text x="76" y="93" text-anchor="middle" fill="rgba(255,255,255,0.82)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10">Matriz Viva o 1 Módulo Solo</text>
+  </g>
+
+  <!-- Bottom Optional Layer: Pack Pro IA -->
+  <g transform="translate(150, 338)">
+    <rect width="340" height="52" rx="14" fill="url(#proGrad)" stroke="rgba(167,139,250,0.45)"/>
+    <text x="170" y="23" text-anchor="middle" fill="#E9D5FF" font-family="Manrope, system-ui, sans-serif" font-size="12" font-weight="700">Capa Opcional · Pack Pro IA</text>
+    <text x="170" y="40" text-anchor="middle" fill="rgba(255,255,255,0.78)" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="10.5">Planillas IA · Inspector Visual en Fotos · Entrevistador de Procesos</text>
+  </g>
+</svg>
