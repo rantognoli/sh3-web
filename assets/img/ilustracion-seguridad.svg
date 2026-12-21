@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none" role="img" aria-label="Ilustración técnica de Seguridad e Higiene">
+  <rect width="400" height="210" fill="#FFF7EB"/>
+  <circle cx="330" cy="40" r="90" fill="#F39200" fill-opacity="0.08"/>
+  <circle cx="70" cy="180" r="70" fill="#F39200" fill-opacity="0.06"/>
+  <!-- Shield + Measurement Grid -->
+  <g transform="translate(56, 36)">
+    <rect x="0" y="16" width="128" height="118" rx="14" fill="#FFFFFF" stroke="#F39200" stroke-opacity="0.32" stroke-width="1.5"/>
+    <rect x="16" y="34" width="54" height="8" rx="4" fill="#F39200"/>
+    <rect x="16" y="52" width="94" height="6" rx="3" fill="#E5E7EB"/>
+    <rect x="16" y="66" width="78" height="6" rx="3" fill="#E5E7EB"/>
+    <!-- Mini bar chart (SRT measurements) -->
+    <rect x="18" y="96" width="14" height="24" rx="4" fill="#FDE68A"/>
+    <rect x="40" y="86" width="14" height="34" rx="4" fill="#FBBF24"/>
+    <rect x="62" y="76" width="14" height="44" rx="4" fill="#F39200"/>
+    <rect x="84" y="92" width="14" height="28" rx="4" fill="#FCD34D"/>
+  </g>
+  <!-- Shield icon card -->
+  <g transform="translate(216, 42)">
+    <rect width="128" height="126" rx="16" fill="#242524"/>
+    <path d="M64 26 L94 38 V64 C94 84 81 98 64 104 C47 98 34 84 34 64 V38 L64 26 Z" fill="#F39200" fill-opacity="0.18" stroke="#F39200" stroke-width="2.2"/>
+    <path d="M53 65 L61 73 L77 56" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

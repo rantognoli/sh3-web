@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 210" fill="none" role="img" aria-label="Ilustración técnica de Calidad y Sistemas ISO">
+  <rect width="400" height="210" fill="#EDF7F8"/>
+  <circle cx="340" cy="45" r="85" fill="#188D9B" fill-opacity="0.09"/>
+  <circle cx="60" cy="175" r="65" fill="#188D9B" fill-opacity="0.06"/>
+  <!-- Process flowchart schematic -->
+  <g transform="translate(46, 38)">
+    <rect x="0" y="14" width="308" height="122" rx="16" fill="#FFFFFF" stroke="#188D9B" stroke-opacity="0.3" stroke-width="1.5"/>
+    <!-- Nodes -->
+    <rect x="22" y="54" width="66" height="40" rx="10" fill="#EDF7F8" stroke="#188D9B" stroke-width="1.6"/>
+    <rect x="34" y="68" width="42" height="5" rx="2.5" fill="#0E6F7D"/>
+    <rect x="34" y="78" width="28" height="4" rx="2" fill="#94A3B8"/>
+
+    <path d="M88 74 H116" stroke="#188D9B" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="116,70 124,74 116,78" fill="#188D9B"/>
+
+    <rect x="124" y="46" width="70" height="56" rx="12" fill="#188D9B"/>
+    <rect x="136" y="64" width="46" height="6" rx="3" fill="#FFFFFF"/>
+    <rect x="136" y="76" width="32" height="5" rx="2.5" fill="#CFFAFE"/>
+
+    <path d="M194 74 H222" stroke="#188D9B" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="222,70 230,74 222,78" fill="#188D9B"/>
+
+    <rect x="230" y="54" width="58" height="40" rx="10" fill="#161817"/>
+    <path d="M250 74 L257 81 L270 67" stroke="#67E8F9" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
